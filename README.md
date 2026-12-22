@@ -77,6 +77,20 @@ A collaborative electronic voting platform designed to provide a secure, accessi
 
 ---
 
+
+### 🤝 Helpio — Disaster Relief & Coordination Platform
+
+A collaborative university project designed to support post-disaster aid distribution and humanitarian coordination.
+
+**Project Focus:** Software requirements analysis, Agile methodologies, Scrum, and collaborative web development.
+
+**My Role:** Development Team Member.
+
+**Stack:** Next.js, React, TypeScript.
+
+[Source Code](https://github.com/joudkattaa/helpio-afet-sistemi)
+
+
 <div align="center">
 
 ### Let's Connect
